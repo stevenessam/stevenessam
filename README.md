@@ -35,10 +35,8 @@ Docker · Git · Jira · Confluence
 
 ### 📡 Internet of Things (IoT)
 
-<img src="https://cdn.simpleicons.org/mqtt/660066" width="52" height="52" alt="MQTT" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/espressif/E7352C" width="52" height="52" alt="ESP32" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=raspberrypi,arduino&theme=dark" height="58" alt="Raspberry Pi and Arduino" />
+<img src="https://cdn.simpleicons.org/mqtt/660066" width="48" height="48" alt="MQTT" />&nbsp;
+<img src="https://cdn.simpleicons.org/espressif/E7352C" width="48" height="48" alt="ESP32" />&nbsp;
+<img src="https://skillicons.dev/icons?i=raspberrypi,arduino&theme=dark" height="48" alt="Raspberry Pi and Arduino" />
 
 MQTT · ESP32 · Raspberry Pi · Arduino
