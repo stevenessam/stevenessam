@@ -6,6 +6,7 @@
 
 ## Technologies & expertise
 
+<div align="center">
 ⚙️ **Back-end et Cloud**
 
 <img src="https://skillicons.dev/icons?i=java,spring,python,aws&theme=dark" height="52" alt="Java, Spring Boot, Python and AWS" />
@@ -38,3 +39,5 @@
 <img src="https://cdn.simpleicons.org/mqtt/660066" width="44" height="44" alt="MQTT" />&nbsp;
 <img src="https://cdn.simpleicons.org/espressif/E7352C" width="44" height="44" alt="ESP32" />&nbsp;
 <img src="https://skillicons.dev/icons?i=raspberrypi,arduino&theme=dark" height="52" alt="Raspberry Pi and Arduino" />
+
+</div>
