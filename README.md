@@ -6,7 +6,7 @@
 
 ## Technologies & expertise
 
-| Catégorie |  |  |  |  |
+| Catégorie&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |:---|:---:|:---:|:---:|:---:|
 | **⚙️ Back-end et Cloud** | <img src="https://skillicons.dev/icons?i=java&theme=dark" height="48" alt="Java" /><br>Java | <img src="https://skillicons.dev/icons?i=spring&theme=dark" height="48" alt="Spring Boot" /><br>Spring Boot | <img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" alt="Python" /><br>Python | <img src="https://skillicons.dev/icons?i=aws&theme=dark" height="48" alt="AWS" /><br>AWS |
 | **📱 Front-end et Mobile** | <img src="https://skillicons.dev/icons?i=angular&theme=dark" height="48" alt="Angular" /><br>Angular | <img src="https://skillicons.dev/icons?i=react&theme=dark" height="48" alt="React" /><br>React | <img src="https://skillicons.dev/icons?i=flutter&theme=dark" height="48" alt="Flutter" /><br>Flutter | <img src="https://skillicons.dev/icons?i=kotlin&theme=dark" height="48" alt="Kotlin" /><br>Kotlin |
