@@ -26,7 +26,7 @@
 <br>
 
 <p><strong>📱 Front-end et Mobile</strong></p>
-<p><img src="https://skillicons.dev/icons?i=angular,react,flutter,kotlin&theme=dark" height="52" alt="Angular, React, Flutter and Kotlin" /></p>
+<p><img src="https://skillicons.dev/icons?i=js,angular,react,flutter,kotlin&theme=dark" height="52" alt="JavaScript, Angular, React, Flutter and Kotlin" /></p>
 <br>
 
 <p><strong>🛠️ Outils et Méthodes</strong></p>
