@@ -2,17 +2,9 @@
 
 <img src="stevenessam.svg" width="100%" alt="Steven Essam - Software Engineer" />
 
-<br>
-
-<a href="https://stevenessam.github.io/"><img src="https://img.shields.io/badge/Portfolio-stevenessam.github.io-576D83?style=for-the-badge" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/stevenessam"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/Available%20immediately-CDI%20%7C%20Freelance-576D83?style=for-the-badge" alt="Available immediately - CDI or Freelance" />
-
 </div>
 
-## Software Engineer - web, mobile and backend, from idea to production
-
-Master's degree in Computer Science from Polytech Nice Sophia, based in Marseille, France. 2+ years of experience designing and developing end-to-end solutions, from backend to frontend, mobile and cloud.
+## Software Engineer - Designing, building and delivering software from end to end.
 
 **22 projects and 5 professional experiences** are presented in detail on my [portfolio](https://stevenessam.github.io/).
 
@@ -29,24 +21,30 @@ Master's degree in Computer Science from Polytech Nice Sophia, based in Marseill
 
 ## Technologies & expertise
 
-<p align="center"><strong>⚙️ Back-end et Bases de données</strong></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=java,spring,python,aws,mysql,mongodb,postgres&theme=dark" height="52" alt="Java, Spring Boot, Python, AWS, MySQL, MongoDB and PostgreSQL" />&nbsp;<img src="https://cdn.simpleicons.org/influxdb/22ADF6" width="42" height="42" alt="InfluxDB" /></p>
+<p><strong>⚙️ Back-end et Bases de données</strong></p>
+<p><img src="https://skillicons.dev/icons?i=java,spring,python,aws,mysql,mongodb,postgres&theme=dark" height="52" alt="Java, Spring Boot, Python, AWS, MySQL, MongoDB and PostgreSQL" />&nbsp;<img src="https://cdn.simpleicons.org/influxdb/22ADF6" width="42" height="42" alt="InfluxDB" /></p>
 <br>
 
-<p align="center"><strong>📱 Front-end et Mobile</strong></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=angular,react,flutter,kotlin&theme=dark" height="52" alt="Angular, React, Flutter and Kotlin" /></p>
+<p><strong>📱 Front-end et Mobile</strong></p>
+<p><img src="https://skillicons.dev/icons?i=angular,react,flutter,kotlin&theme=dark" height="52" alt="Angular, React, Flutter and Kotlin" /></p>
 <br>
 
-<p align="center"><strong>🛠️ Outils et Méthodes</strong></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=docker,git&theme=dark" height="52" alt="Docker and Git" />&nbsp;<img src="https://cdn.simpleicons.org/jira/2684FF" width="42" height="42" alt="Jira" />&nbsp;<img src="https://cdn.simpleicons.org/confluence/4F8EF7" width="42" height="42" alt="Confluence" />&nbsp;<img src="https://cdn.simpleicons.org/mqtt/660066" width="44" height="44" alt="MQTT" /></p>
+<p><strong>🛠️ Outils et Méthodes</strong></p>
+<p><img src="https://skillicons.dev/icons?i=docker,git&theme=dark" height="52" alt="Docker and Git" />&nbsp;<img src="https://cdn.simpleicons.org/jira/2684FF" width="42" height="42" alt="Jira" />&nbsp;<img src="https://cdn.simpleicons.org/confluence/4F8EF7" width="42" height="42" alt="Confluence" />&nbsp;<img src="https://cdn.simpleicons.org/mqtt/660066" width="44" height="44" alt="MQTT" /></p>
 <br>
 
 ## GitHub activity
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=stevenessam&hide_border=true&background=00000000&ring=576D83&fire=576D83&currStreakLabel=576D83&sideLabels=576D83&currStreakNum=576D83&sideNums=576D83&dates=576D83" height="170" alt="GitHub contribution streak" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=stevenessam&layout=compact&hide_border=true&langs_count=6&hide=html,css&title_color=576D83&text_color=576D83&bg_color=00000000" height="170" alt="Most used languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=stevenessam&hide_border=true&background=00000000&ring=9FB6CC&fire=9FB6CC&currStreakLabel=E6EDF3&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9FB6CC" />
+  <img src="https://streak-stats.demolab.com?user=stevenessam&hide_border=true&background=00000000&ring=576D83&fire=576D83&currStreakLabel=24292F&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=576D83" height="170" alt="GitHub contribution streak" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=stevenessam&layout=compact&hide_border=true&langs_count=6&hide=html,css&title_color=E6EDF3&text_color=E6EDF3&bg_color=00000000" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=stevenessam&layout=compact&hide_border=true&langs_count=6&hide=html,css&title_color=24292F&text_color=24292F&bg_color=00000000" height="170" alt="Most used languages" />
+</picture>
 
 </div>
 
