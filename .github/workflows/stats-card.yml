@@ -5,7 +5,7 @@ name: Update stats card
 # start another run (no loop). Use "Run workflow" for a manual refresh.
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "17 3 * * 1"
   workflow_dispatch:
 
 permissions:
