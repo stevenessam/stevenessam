@@ -14,10 +14,10 @@
 
 ## What I build
 
-- **Web applications** - business websites, catalogues, admin back-offices and content management
+- **Web applications** - business websites, e-commerce, admin back-offices, content management and supervision
 - **Mobile applications** - Flutter/Dart and native Android/Kotlin
 - **Backend systems and APIs** - REST APIs, data processing and integrations
-- **AI automation** - agents that automate customer support and social media workflows
+- **AI automation** - intelligent agents and automated workflows for businesses
 
 ## Technologies & expertise
 
