@@ -39,8 +39,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=stevenessam&background=0D1117&border=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=E6EDF3&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
-  <img src="https://streak-stats.demolab.com?user=stevenessam&background=FFFFFF&border=D0D7DE&ring=0969DA&fire=0969DA&currStreakLabel=24292F&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A" height="180" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=stevenessam&background=FFFFFF&border=D0D7DE&ring=0969DA&fire=0969DA&currStreakLabel=24292F&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A" height="180" align="middle" alt="GitHub contribution streak" />
 </picture>
+&nbsp;
+<img align="middle" src="https://komarev.com/ghpvc/?username=stevenessam&label=Profile%20views&color=576D83&style=flat-square" alt="Profile views" />
 
 </div>
 
