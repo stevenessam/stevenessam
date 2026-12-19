@@ -162,7 +162,7 @@ def render_card(data: dict, theme: dict) -> str:
             {side_column(centers[2], data['longest'], 'Longest Streak', data['longest_range'], theme)}
         </g>
         <g>
-            {side_column(centers[3], data['views'], 'Profile views', '', theme)}
+            {side_column(centers[3], data['views'], 'Profile views', 'Jan 1 - Present', theme)}
         </g>
 </svg>
 """
